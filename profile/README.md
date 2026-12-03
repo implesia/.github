@@ -1,6 +1,6 @@
 <div align="center">
 
-# Implesia IT Ltd.
+# Implesia Limited
 
 **Building digital products that help businesses stay ahead.**
 
